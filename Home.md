@@ -5,7 +5,7 @@ Completely automate the Power off procedures in the event that we need to shut d
 
 ### Version Road Map:  
 Major features and the tasks to define the version  
-* v1.0 - First operational version  
+* v1.0 - First operational version.  First Release.    
 * v0.1 - The tasks to complete to get to the major version  
 * v1.1 - The first operational version with new feature (task)  
 * v1.1.1 - The first operational version with a new feature and bug fix  
