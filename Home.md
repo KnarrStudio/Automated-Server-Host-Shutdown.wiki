@@ -1,4 +1,4 @@
-# Welcome to the Automated-Server-Host-Shutdown wiki!
+# Automated-Server-Host-Shutdown wiki!
 
 ## Purpose: 
 Completely automate the Power off procedures in the event that we need to shut down for a power outage.
